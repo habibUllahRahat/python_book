@@ -37,7 +37,7 @@ print("value of b is : ",b,"and its type is : ",type(b));
 print("value of c is : ",c,"and its type is : ",type(c));
 
 # we can use ast module to parse the string into its actual Python type
-import ast
+import ast # This module provides a function called literal_eval() that safely parses a string containing a Python literal or container structure. It can be used to safely evaluate strings
 raw_inputs = input("Please input a,b,c : ").split()
 # Dynamically parse each string into its actual Python type
 a, b, c = [ast.literal_eval(val) for val in raw_inputs]
